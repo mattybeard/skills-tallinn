@@ -49,6 +49,7 @@ Read [state-management.md](references/state-management.md) when creating or chan
 - Clean up component-owned subscriptions, timers and effects on unmount when needed; guard against stale callbacks.
 - Use stable keys, semantic HTML and accessible interaction controls. Do not add memoisation without a reason.
 - UI libraries are project choices; do not introduce Fluent UI, Tailwind or another library unless asked or already established.
+- Declare components as named functions that take a single `props` parameter and declare an explicit return type, for example `export function PokemonCard(props: PokemonCardProps): React.JSX.Element`. Do not destructure props in the parameter list. Read values through `props.x` or assign them to locals in the function body.
 
 Read [react-patterns.md](references/react-patterns.md) when changing components, hooks, forms or accessibility behaviour.
 
